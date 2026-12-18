@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Komunitas Perempuan · Ruang Bertumbuh</title>
+<meta name="claude:search" content="Halaman perkenalan Komunitas Perempuan, sebuah ruang pertemanan, berkarya, dan bertumbuh bagi perempuan dari semua latar belakang. Berisi tentang ruang ini, tiga nilai (berdaya, berkarya, bertumbuh), rencana pertemuan pertama, kesepakatan bersama, dan pertanyaan umum. Tampilan editorial minimalis berwarna gading hangat dan arang.">
+<meta name="description" content="Ruang pertemanan, berkarya, dan bertumbuh bagi perempuan dari semua latar belakang.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f6f1e8; --surface:#efe8db; --ink:#1d1b19; --muted:#6b645b; --line:#d9d0c0; --accent:#1d1b19; --on-accent:#f6f1e8;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#171513;--surface:#201d1a;--ink:#f1ebdf;--muted:#a49b8d;--line:#35302a;--accent:#f1ebdf;--on-accent:#171513;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#171513;--surface:#201d1a;--ink:#f1ebdf;--muted:#a49b8d;--line:#35302a;--accent:#f1ebdf;--on-accent:#171513;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--on-accent);padding:8px 14px;z-index:30}
+.skip:focus{left:12px;top:calc(env(safe-area-inset-top,0px) + 8px)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.2}
+.brand b{font-family:var(--serif);font-weight:500;font-size:1.3rem;letter-spacing:.01em}
+.brand small{font-size:.62rem;letter-spacing:.2em;color:var(--muted)}
+nav{display:flex;gap:22px;align-items:center;font-size:.9rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+nav .cta{color:var(--on-accent);background:var(--accent);padding:8px 18px;border-radius:999px}
+.eyebrow{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(2.8rem,8vw,5.6rem);letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.6vw,3.1rem)}
+h3{font-size:1.7rem}
+em{font-style:italic;font-weight:400}
+.hero{padding:clamp(56px,10vw,120px) 0 clamp(48px,8vw,96px);border-bottom:1px solid var(--line)}
+.hero p.lead{max-width:540px;font-size:1.1rem;color:var(--muted);margin:28px 0 32px}
+.btn{display:inline-block;text-decoration:none;border:1px solid var(--ink);padding:12px 26px;border-radius:999px;font-size:.92rem}
+.btn:hover{background:var(--accent);color:var(--on-accent)}
+.note{font-size:.82rem;color:var(--muted);margin-top:20px;font-style:italic}
+.quote{background:var(--surface);padding:clamp(48px,8vw,88px) 0;text-align:center;border-bottom:1px solid var(--line)}
+.quote h2{margin:14px 0 20px}
+section{padding:clamp(56px,9vw,104px) 0;border-bottom:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,6vw,72px);align-items:start}
+.split p{color:var(--muted);margin:0 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:40px}
+.card{border:1px solid var(--line);padding:28px;border-radius:4px;background:var(--bg)}
+.card .ic{font-family:var(--serif);font-size:1.6rem;display:block;margin-bottom:14px}
+.card p{color:var(--muted);margin:10px 0 16px}
+.card small{font-size:.78rem;letter-spacing:.05em;color:var(--muted);border-top:1px solid var(--line);display:block;padding-top:12px}
+.event{margin-top:36px;display:grid;grid-template-columns:1fr 1.3fr;gap:0;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.event .art{background:var(--surface);padding:40px;display:flex;flex-direction:column;justify-content:center;gap:10px;font-family:var(--serif);font-size:1.7rem;line-height:1.3}
+.event .art span.tag{font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.event .info{padding:40px}
+.event .info p{color:var(--muted)}
+.event .meta{font-size:.85rem;border-top:1px solid var(--line);padding-top:14px;margin-top:18px}
+.rules{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.rules li{border-top:1px solid var(--ink);padding-top:14px;color:var(--muted)}
+.rules li b{display:block;font-family:var(--serif);font-size:1.4rem;color:var(--ink);font-weight:500}
+.join{background:var(--accent);color:var(--on-accent);text-align:center;border-bottom:0}
+.join .eyebrow{color:inherit;opacity:.7}
+.join h2{margin:14px 0 18px}
+.join p{max-width:520px;margin:0 auto 28px;opacity:.85}
+.join .btn{border-color:var(--on-accent)}
+.join .btn:hover{background:var(--on-accent);color:var(--accent)}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+details summary{cursor:pointer;font-family:var(--serif);font-size:1.4rem;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";float:right;color:var(--muted)}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin:12px 0 0;max-width:640px}
+footer{padding:36px 0;color:var(--muted);font-size:.85rem}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:720px){.split,.event{grid-template-columns:1fr}nav{gap:14px;font-size:.82rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#utama">Langsung ke isi</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#utama"><b>✳ komunitas perempuan</b><small>SEBUAH RUANG YANG SEDANG TUMBUH</small></a>
+    <nav>
+      <a href="#tentang">Tentang</a>
+      <a href="#kegiatan">Kegiatan</a>
+      <a class="cta" href="#bergabung">Mari bertumbuh ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="utama">
+  <div class="hero"><div class="wrap">
+    <p class="eyebrow">Untuk perempuan, dari semua latar belakang</p>
+    <h1 style="margin-top:18px">Ada ruang untukmu <em>bertumbuh.</em></h1>
+    <p class="lead">Tempat untuk menjadi diri sendiri, menemukan teman, dan mencoba hal baru. Kita bertumbuh bersama, dengan ritme masing-masing.</p>
+    <a class="btn" href="#tentang">Kenali ruang ini ↗</a>
+    <p class="note">Nama sementara. Semangatnya sudah ada.</p>
+  </div></div>
+
+  <div class="quote"><div class="wrap">
+    <p class="eyebrow">Catatan kecil untuk dirimu</p>
+    <h2>Pelan-pelan juga<br><em>tetap bertumbuh.</em></h2>
+    <p class="eyebrow">Berdaya · Berkarya · Bertumbuh</p>
+  </div></div>
+
+  <section id="tentang"><div class="wrap">
+    <div class="split">
+      <div><p class="eyebrow">01 / Tentang ruang ini</p>
+        <h2 style="margin-top:14px">Kamu tidak harus sudah “jadi” untuk hadir di sini.</h2></div>
+      <div>
+        <p>Kami sedang merancang komunitas perempuan yang hangat dan terbuka. Sebuah tempat untuk saling mengenal, belajar, dan memberi dukungan tanpa membandingkan perjalanan.</p>
+        <p>Boleh datang dengan banyak ide. Boleh juga sedang mencari arah. Kehadiranmu tidak diukur dari seberapa produktif kamu hari ini.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="nilai"><div class="wrap">
+    <p class="eyebrow">02 / Yang menyatukan kita</p>
+    <h2 style="margin-top:14px">Tiga cara untuk tumbuh.</h2>
+    <div class="cards">
+      <article class="card"><span class="ic">↗</span><h3>Berdaya</h3><p>Mengenali potensi diri dan menemukan keberanian untuk mengambil langkah kecil.</p><small>Belajar keterampilan · Berbagi pengalaman</small></article>
+      <article class="card"><span class="ic">✳</span><h3>Berkarya</h3><p>Mencoba, membuat, dan menikmati proses. Tidak harus mahir untuk mulai berkarya.</p><small>Merajut · Menulis · Proyek kreatif</small></article>
+      <article class="card"><span class="ic">♡</span><h3>Bertumbuh</h3><p>Menemukan pertemanan yang saling mendukung, dengan ruang untuk ritme masing-masing.</p><small>Teman belajar · Refleksi bersama</small></article>
+    </div>
+  </div></section>
+
+  <section id="kegiatan"><div class="wrap">
+    <p class="eyebrow">03 / Bayangan pertemuan pertama</p>
+    <h2 style="margin-top:14px">Kenalan sambil berkarya.</h2>
+    <div class="event">
+      <div class="art"><span class="tag">Masih berupa rencana</span>sedikit cerita,<br>sedikit warna,<br><em>sebuah awal.</em> ✿</div>
+      <div class="info">
+        <p class="eyebrow">Craft &amp; Conversation</p>
+        <h3 style="margin:10px 0 14px">Satu karya kecil. Satu pertemanan baru.</h3>
+        <p>Membuat kolase kartu harapan sambil berkenalan. Kamu boleh berbagi cerita, atau cukup menikmati aktivitasnya.</p>
+        <div class="meta">Usulan: 5–8 peserta · 90 menit · Ramah pemula<br><em>Tanggal, tempat, dan biaya belum ditentukan.</em></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="kesepakatan"><div class="wrap">
+    <p class="eyebrow">04 / Kenyamanan kita, tanggung jawab bersama</p>
+    <h2 style="margin-top:14px">Ruang yang kita rawat bersama.</h2>
+    <ul class="rules">
+      <li><b>01</b>Berbagi cerita selalu menjadi pilihan.</li>
+      <li><b>02</b>Perbedaan dihormati, bukan dihakimi.</li>
+      <li><b>03</b>Cerita dan foto dibagikan hanya dengan izin.</li>
+      <li><b>04</b>Batas pribadi setiap orang dihargai.</li>
+    </ul>
+  </div></section>
+
+  <section id="bergabung" class="join"><div class="wrap">
+    <p class="eyebrow">Sebuah awal yang sedang disiapkan</p>
+    <h2>Tempatmu untuk tumbuh, <em>sedang kita siapkan.</em></h2>
+    <p>Pendaftaran belum dibuka. Saat rencana kegiatan dan pengelola sudah siap, informasi bergabung akan ditambahkan di sini.</p>
+    <a class="btn" href="#kegiatan">Lihat rencana kegiatan ↗</a>
+  </div></section>
+
+  <section id="faq" style="border-bottom:0"><div class="wrap" style="max-width:780px">
+    <p class="eyebrow">Mungkin kamu bertanya</p>
+    <h2 style="margin:14px 0 28px">Pertanyaan umum.</h2>
+    <details><summary>Apakah terbuka untuk semua latar belakang?</summary><p>Ya. Komunitas ini ditujukan bagi perempuan dari berbagai latar belakang. Rentang usia peserta untuk kegiatan pertama masih akan ditentukan.</p></details>
+    <details><summary>Haruskah sudah punya keterampilan kreatif?</summary><p>Tidak. Kegiatan dirancang sebagai ruang mencoba dan belajar bersama. Kamu tidak harus menghasilkan karya yang sempurna.</p></details>
+    <details><summary>Apakah harus bercerita atau ikut foto?</summary><p>Tidak. Kamu boleh memilih untuk mendengarkan dan menolak dokumentasi. Persetujuan untuk mengambil dan memublikasikan foto akan diminta secara terpisah.</p></details>
+  </div></section>
+</main>
+
+<footer><div class="wrap row">
+  <span>✳ komunitas perempuan</span>
+  <span>Nama sementara · Dibuat dengan ruang untuk bertumbuh.</span>
+  <a href="#utama">Kembali ke atas ↑</a>
+</div></footer>
+</body>
+</html>
